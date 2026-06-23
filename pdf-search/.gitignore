@@ -1,0 +1,4 @@
+pdfs/
+storage/
+__pycache__/
+*.pyc
